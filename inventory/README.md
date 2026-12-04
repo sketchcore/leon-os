@@ -10,7 +10,7 @@ A register of tools changes often. Leon OS holds instructions only. The live lis
 
 This file holds the link and the rules for the register. It does not hold the rows. Do not put tables here.
 
-- The register lives in Kenji's Notion tech stack register. Link to be added by Kenji.
+- The [Notion Tech Stack Register](https://app.notion.com/p/42c0bad7c75e81079331d823c1e36c5d) holds every tool, subscription, connector, API, library, repo, hosting, device, and API key location, and is the single place for that data.
 - Status values are: Exploring, Adopted, Deprecated, Removed.
 - Record the location of a secret only. Never write a key, password, token, cookie, or card number.
 - Kenji (Leon's CTO agent) is moving the Firecrawl and Kylon Radars rows from the old tables in this file into that register.
