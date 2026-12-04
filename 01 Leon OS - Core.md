@@ -1,6 +1,6 @@
 # Leon OS: Core
 
-**Version:** v0.3 DRAFT  
+**Version:** v0.4 DRAFT  
 **Date:** 4 December 2026  
 **Owner:** Leon Lee
 
@@ -14,7 +14,7 @@ Leon uses many AI tools, and those tools will change. These rules need to last b
 
 ## What goes here
 
-This file holds the main rules: how decisions are ranked, the list of areas and roles, where things live, and the rules for writing and storing work. More detail lives in the other files in this folder. Role instructions will live in [roles/](roles/). The map of where things are stored is in [meta/storage-map.md](meta/storage-map.md).
+This file holds the main rules: how decisions are ranked, the list of areas and roles, where things live, and the rules for writing and storing work. More detail lives in the other files in this folder. Role instructions will live in [roles/](roles/). Tool-specific rules that do not contradict this file live under [platforms/](platforms/). Short notes awaiting review live in [inbox/](inbox/). The map of where things are stored is in [meta/storage-map.md](meta/storage-map.md).
 
 ## How to add or change something
 
@@ -87,4 +87,4 @@ Role instruction pages will live in [roles/](roles/). Until they are written, us
 
 ## Version
 
-This file is v0.3 DRAFT, pending Leon's review. The short pasteable summary is [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md). That file must quote this version number. Changes to Core, Quickstart, roles, tools or rules are logged in [03 Change Log.md](03%20Change%20Log.md).
+This file is v0.4 DRAFT, pending Leon's review. The short pasteable summary is [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md). That file must quote this version number. Changes to Core, Quickstart, roles, tools or rules are logged in [03 Change Log.md](03%20Change%20Log.md).

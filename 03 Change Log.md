@@ -20,6 +20,7 @@ Julie (Leon's information and storage agent) makes sure changes are logged. Anyo
 
 | Date (SGT) | Who | What | Version |
 | --- | --- | --- | --- |
+| 4 Dec 2026 | Julie (Leon's information and storage agent) | Added platforms/ with README and starter pages (Grok Bot, Muse, Doubao, Claude, Hark, OpenBot). Grok Bot: Composer 2.5 for Cursor cloud agents. Added inbox/ for learns pending weekly review and PR approval. Bumped Core and README to v0.4 DRAFT. | v0.4 DRAFT |
 | 4 Dec 2026 | Julie (Leon's information and storage agent) | Set the GitHub repository sketchcore/leon-os as the official copy (master). The Google Drive folder is now a read-only mirror, updated after GitHub. If they differ, GitHub wins. Added a top-level README.md as the main entry point (00 README.md is now a pointer). Noted that Leon's other GitHub accounts, such as connectivehub, get collaborator access as a backup. Bumped to v0.3 DRAFT. | v0.3 DRAFT |
 | 4 Dec 2026 | Julie (Leon's information and storage agent) | Rewrote every file so each one explains what it is, why it exists, what goes here, how to change it, and who looks after it, before any other content. Inventory now has empty starter tables. Bumped to v0.2 DRAFT. | v0.2 DRAFT |
 | 4 Dec 2026 | Julie (Leon's information and storage agent) | Created the Leon OS folder shell in thehongxuanlee@gmail.com Drive: Core, Quickstart, Change Log, area READMEs, role template, meta pages, inventory, skills and secrets placeholders. All marked v0.1 DRAFT. No role pages filled in. Secrets deferred. Notion not touched. | v0.1 DRAFT |

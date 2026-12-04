@@ -2,7 +2,7 @@
 
 This folder is Leon Lee's personal operating system: a set of plain text files that tell every AI working for him who he is, how his work is organised, where to put things, and what needs his approval.
 
-**Version:** v0.3 DRAFT  
+**Version:** v0.4 DRAFT  
 **Date:** 4 December 2026  
 **Owner:** Leon Lee  
 **Official copy (master):** the GitHub repository [sketchcore/leon-os](https://github.com/sketchcore/leon-os). sketchcore is Leon's personal GitHub account.  
@@ -22,6 +22,8 @@ Leon uses many AI tools, including Grok Bot, Muse, Doubao and Claude, and those 
 - [meta/](meta/) has the storage map and the guide for writing instructions.
 - [inventory/](inventory/) is the list of tools, subscriptions, cloud services, code repositories, devices and API keys.
 - [skills/](skills/) is for reusable how-to guides that any tool can load.
+- [platforms/](platforms/) has one page per AI tool for rules that apply only on that platform. Core still wins if anything conflicts.
+- [inbox/](inbox/) is where Leon or any AI leaves short notes about learns that should become lasting rules; Julie (Leon's information and storage agent) reviews weekly.
 - [secrets/](secrets/) is an empty placeholder. No passwords or keys are stored here yet.
 - [00 README.md](00%20README.md) is a short pointer to this file, so the folder sorts clearly in Google Drive.
 
@@ -47,4 +49,4 @@ Clone or download the GitHub repository, or copy the Drive mirror after it has b
 
 ## Version
 
-This is v0.3 DRAFT, pending Leon's review. Role instruction pages are not filled in yet. The inventory has empty tables waiting to be filled. Secrets are not stored here yet. Notion has not been updated to match this folder.
+This is v0.4 DRAFT, pending Leon's review. Platform pages and the inbox are new in v0.4. Role instruction pages are not filled in yet. The inventory has empty tables waiting to be filled. Secrets are not stored here yet. Notion has not been updated to match this folder.
