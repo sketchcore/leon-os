@@ -8,15 +8,15 @@ Roles move between tools. A standard shape means you can change the current tool
 
 ## What goes here
 
-Do not write a real role into this file. Copy it, rename the copy after the role, and fill in the sections below: purpose, scope, reports to, projects, current tool, where it reads, where it writes, what needs Leon's approval, and handoffs.
+Do not write a real role into this file. Copy it to `roles/<name>/README.md`. Use the role's first name, in lowercase, for the folder name. Fill in the sections below.
 
 ## How to add or change something
 
-If the template itself needs a new section, get Leon's approval, update this file, and add a line to [03 Change Log.md](../03%20Change%20Log.md). Then update any role files that should match. Read [meta/how-to-write-instructions.md](../meta/how-to-write-instructions.md) for the writing rules. Make the change in the GitHub repository first, then update the Google Drive mirror to match.
+If the template itself needs a new section, get Leon's approval, update this file, and add a line to [03 Change Log.md](../03%20Change%20Log.md). Then update any role pages that must match. Read [meta/how-to-write-instructions.md](../meta/how-to-write-instructions.md) for the writing rules. Make the change in the GitHub repository first, then update the Google Drive mirror to match.
 
 ## Who looks after it
 
-Julie (Leon's information and storage agent) looks after the template. Hana (Leon's HR agent) looks after the content of each role file.
+Julie (Leon's information and storage agent) looks after the template. Hana (Leon's HR agent) looks after the content of each role page.
 
 ---
 
@@ -46,9 +46,17 @@ Which projects or areas this role touches.
 
 Which tool runs this role today. Backup tools, if any.
 
+## SOPs I run
+
+List each SOP this role runs, with a link. For a shared SOP, link to `../../sops/<name>.md`. For a SOP that only this role uses, link to `sops/<name>.md` in this folder. If there are none yet, write "None yet".
+
+## Skills I use
+
+List each skill this role uses, with a link. For a shared skill, link to `../../skills/<name>/SKILL.md`. For a skill that only this role uses, link to `skills/<name>/SKILL.md` in this folder. If there are none yet, write "None yet".
+
 ## Where it reads
 
-Which Leon OS files, Notion pages, Drive folders or other sources this role should read.
+Which Leon OS files, Notion pages, Drive folders or other sources this role reads.
 
 ## Where it writes
 

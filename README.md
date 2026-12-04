@@ -2,7 +2,7 @@
 
 This folder is Leon Lee's personal operating system: a set of plain text files that tell every AI working for him who he is, how his work is organised, where to put things, and what needs his approval.
 
-**Version:** v0.5 DRAFT  
+**Version:** v0.6  
 **Date:** 4 December 2026  
 **Owner:** Leon Lee  
 **Official copy (master):** the GitHub repository [sketchcore/leon-os](https://github.com/sketchcore/leon-os). sketchcore is Leon's personal GitHub account.  
@@ -18,18 +18,19 @@ Leon uses many AI tools, including Grok Bot, Muse, Doubao and Claude, and those 
 - [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md) is a short summary you can paste into a tool that cannot open this repository.
 - [03 Change Log.md](03%20Change%20Log.md) is the history of changes to Leon OS itself.
 - [areas/](areas/) has a home for Connective Labs (Leon's company), for projects, and for personal life.
-- [roles/](roles/) holds one instruction file per role (template only so far) and [roles/identity-register.md](roles/identity-register.md) for Leon's accounts, roles versus platforms, and signing shared writes.
-- [meta/](meta/) has the storage map and the guide for writing instructions.
-- [inventory/](inventory/) is the list of tools, subscriptions, cloud services, code repositories, devices and API keys.
-- [skills/](skills/) is for reusable how-to guides that any tool can load.
-- [platforms/](platforms/) has one page per AI tool for rules that apply only on that platform. Core still wins if anything conflicts.
-- [inbox/](inbox/) is where Leon or any AI leaves short notes about learns that should become lasting rules; Julie (Leon's information and storage agent) reviews weekly.
-- [secrets/](secrets/) is an empty placeholder. No passwords or keys are stored here yet.
+- [roles/](roles/) holds one folder per role. The role page is `roles/<name>/README.md`. [roles/identity-register.md](roles/identity-register.md) lists Leon's accounts, roles versus platforms, and the signing rule for shared writes.
+- [sops/](sops/) holds shared SOPs. A SOP that only one role uses lives in that role's folder.
+- [skills/](skills/) holds shared skills. A skill that only one role uses lives in that role's folder.
+- [meta/](meta/) has the storage map, the [folder layout](meta/folder-layout.md), and the [guide for writing instructions](meta/how-to-write-instructions.md).
+- [inventory/](inventory/) is a pointer to the tech stack register in Notion. It does not hold the rows.
+- [platforms/](platforms/) has one page per AI tool for rules that apply only on that platform. Kenji (Leon's CTO agent) owns this folder. Core still wins if anything conflicts.
+- [inbox/](inbox/) is where Leon or any AI leaves short notes about lessons that must become lasting rules. Julie (Leon's information and storage agent) reviews it each week.
+- [secrets/](secrets/) is a pointer to the password manager. No passwords or keys are stored here.
 - [00 README.md](00%20README.md) is a short pointer to this file, so the folder sorts clearly in Google Drive.
 
 ## How to add or change something
 
-Make the change in the GitHub repository first. Then update the Google Drive mirror to match. Do not add a new top-level file or folder without Leon's approval, or without asking Julie (Leon's information and storage agent). If you change Core, Quickstart, a role, a rule or a tool, add a line to [03 Change Log.md](03%20Change%20Log.md). Keep every file as plain Markdown. Do not convert them to Google Docs.
+Make the change in the GitHub repository first. Then update the Google Drive mirror to match. Do not add a new top-level file or folder without Leon's approval, or without asking Julie (Leon's information and storage agent). If you change Core, Quickstart, a role, a rule or a tool, add a line to [03 Change Log.md](03%20Change%20Log.md). Keep every file as plain Markdown. Do not convert them to Google Docs. Follow [meta/how-to-write-instructions.md](meta/how-to-write-instructions.md).
 
 ## Who looks after it
 
@@ -38,15 +39,17 @@ Julie (Leon's information and storage agent) looks after this folder and how it 
 ## How to read it
 
 1. Start with [01 Leon OS - Core.md](01%20Leon%20OS%20-%20Core.md). That file is the authority.
-2. If you cannot open this repository, use [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md). Paste it into the tool's instructions. Quickstart is a short summary. Core still wins.
-3. Then open the file for your role in [roles/](roles/) when it exists. Until then, use the role list in Core and the template in [roles/_role-template.md](roles/_role-template.md). Read [roles/identity-register.md](roles/identity-register.md) for accounts and how to sign shared writes.
-4. For where things live, read [meta/storage-map.md](meta/storage-map.md).
-5. For how to write or update a role's instructions, read [meta/how-to-write-instructions.md](meta/how-to-write-instructions.md).
+2. If you cannot open this repository, paste [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md) into the tool. Core still wins.
+3. Then open your role page at `roles/<name>/README.md` when it exists.
+4. Until then, use the role list in Core and [roles/_role-template.md](roles/_role-template.md).
+5. Read [roles/identity-register.md](roles/identity-register.md) for accounts and how to sign shared writes.
+6. For where things live, read [meta/storage-map.md](meta/storage-map.md). For the folders, read [meta/folder-layout.md](meta/folder-layout.md).
+7. For how to write a file, read [meta/how-to-write-instructions.md](meta/how-to-write-instructions.md).
 
 ## How to pack it up
 
-Clone or download the GitHub repository, or copy the Drive mirror after it has been updated. Do not convert the `.md` files to Google Docs. They must stay as text. Do not pack secrets. The `secrets/` folder is empty on purpose until Leon chooses a password manager.
+Clone or download the GitHub repository, or copy the Drive mirror after it has been updated. Do not convert the `.md` files to Google Docs. They must stay as text. Do not pack secrets. The `secrets/` folder is a pointer only.
 
 ## Version
 
-This is v0.5 DRAFT, pending Leon's review. The identity register is new in v0.5. Role instruction pages are not filled in yet. The inventory has empty tables waiting to be filled. Secrets are not stored here yet. Notion has not been updated to match this folder.
+This is v0.6. Role instruction pages are not filled in yet. The inventory is a pointer to Kenji's Notion tech stack register. Secrets are not stored here. Notion has not yet been updated to match this folder, except that Kenji is moving the Firecrawl and Kylon Radars rows into the register.

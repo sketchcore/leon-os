@@ -16,10 +16,11 @@ Add a new row at the top of the table (just under the header) when you change Co
 
 ## Who looks after it
 
-Julie (Leon's information and storage agent) makes sure changes are logged. Anyone who edits Leon OS should add their own line.
+Julie (Leon's information and storage agent) makes sure changes are logged. Anyone who edits Leon OS must add their own line.
 
 | Date (SGT) | Who | What | Version |
 | --- | --- | --- | --- |
+| 4 Dec 2026 | Julie (Grok Bot) | v0.6: rewrote the writing rules in Simplified Technical English, with size limits, a field test, and a 30-day rule for retired items. Added meta/folder-layout.md and sops/. Role pages now live in roles/<name>/README.md. Role-only SOPs and skills live in that folder. Shared SOPs and skills stay in sops/ and skills/. Inventory is now a pointer to Kenji's Notion tech stack register; Kenji is moving the Firecrawl and Kylon Radars rows there. Kenji owns platforms/. Updated Core, Quickstart, README, the storage map, and the related READMEs and template. | v0.6 |
 | 4 Dec 2026 | Kenji (Leon's CTO agent) | inventory/README.md: aligned all registers on Status (Exploring, Adopted, Deprecated, Removed), Where it runs, Who can use it / how to reach, Owner, and Backup account; added Firecrawl (self-hosted, Exploring, Muse's computer) and Kylon Radars OSS module (Exploring). | v0.5 DRAFT |
 | 4 Dec 2026 | Julie (Leon's information and storage agent) | Added roles/identity-register.md: Leon's accounts table, agents vs platforms, signing rule Role (Platform). Updated README, Core, storage map, roles README. Bumped to v0.5 DRAFT. | v0.5 DRAFT |
 | 4 Dec 2026 | Julie (Leon's information and storage agent) | Added platforms/ with README and starter pages (Grok Bot, Muse, Doubao, Claude, Hark, OpenBot). Grok Bot: Composer 2.5 for Cursor cloud agents. Added inbox/ for learns pending weekly review and PR approval. Bumped Core and README to v0.4 DRAFT. | v0.4 DRAFT |

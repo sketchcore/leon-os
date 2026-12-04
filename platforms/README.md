@@ -1,6 +1,6 @@
 # Platforms
 
-This folder holds one page per AI tool Leon uses. Each page explains how that tool should work with Leon OS when the rules are not the same on every platform.
+This folder holds one page per AI tool Leon uses. Each page explains how Leon OS applies on that platform when the steps are not the same on every platform.
 
 ## Why it exists
 
@@ -11,12 +11,12 @@ This folder holds one page per AI tool Leon uses. Each page explains how that to
 - [platforms/README.md](README.md) (this file) explains how platform pages relate to Core.
 - One Markdown file per tool, named `platforms/<tool>.md` (for example [grok-bot.md](grok-bot.md), [muse.md](muse.md)).
 
-A platform page may add tool-specific rules. It must never contradict Core. If a platform page and Core disagree, Core wins.
+A platform page holds only the rules that apply on that platform. It must not contradict Core. If a platform page and Core disagree, Core wins.
 
 ## How to add or change something
 
-Do not add a new platform file without Leon's approval, or without asking Julie (Leon's information and storage agent). When you add or change a platform page, read Core first, then update the page. If the change is lasting policy, add a line to [03 Change Log.md](../03%20Change%20Log.md). Tool-specific facts that are not yet ready for Core can go in [inbox/](../inbox/) until Julie (Leon's information and storage agent) folds them into a pull request. Make the change in the GitHub repository first, then update the Google Drive mirror to match.
+Do not add a new platform file without Leon's approval. Ask Kenji (Leon's CTO agent) if the question is about models, APIs, or cost. Ask Julie (Leon's information and storage agent) if the question is about file shape. When you add or change a platform page, read Core first, then update the page. If the change is lasting policy, add a line to [03 Change Log.md](../03%20Change%20Log.md). Tool-specific facts that are not yet ready for Core can go in [inbox/](../inbox/) until Julie folds them into a pull request. Make the change in the GitHub repository first, then update the Google Drive mirror to match.
 
 ## Who looks after it
 
-Julie (Leon's information and storage agent) keeps platform pages in the right shape and place. Kenji (Leon's CTO agent) may help when a rule is about models, APIs, or cost.
+Kenji (Leon's CTO agent) owns this folder and the content of each platform page. Julie (Leon's information and storage agent) checks that the files are in the right shape and the right place.
