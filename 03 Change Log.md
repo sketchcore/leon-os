@@ -1,0 +1,25 @@
+# Change Log
+
+This file is the history of changes to Leon OS: who changed a role, a tool, a rule, or a file, and when.
+
+## Why it exists
+
+Many people and AI tools will edit these files. A single log makes it possible to see what changed, and which version of the rules a tool is following.
+
+## What goes here
+
+One line per change, with the date in Asia/Singapore time, who made the change, what changed, and the version number. Do not log ordinary project work here. Only log changes to Leon OS itself.
+
+## How to add or change something
+
+Add a new row at the top of the table (just under the header) when you change Core, Quickstart, a role, a tool, a rule, or the structure of this folder. Do not edit or delete old rows. Make the change in the GitHub repository first, then update the Google Drive mirror to match.
+
+## Who looks after it
+
+Julie (Leon's information and storage agent) makes sure changes are logged. Anyone who edits Leon OS should add their own line.
+
+| Date (SGT) | Who | What | Version |
+| --- | --- | --- | --- |
+| 4 Dec 2026 | Julie (Leon's information and storage agent) | Set the GitHub repository sketchcore/leon-os as the official copy (master). The Google Drive folder is now a read-only mirror, updated after GitHub. If they differ, GitHub wins. Added a top-level README.md as the main entry point (00 README.md is now a pointer). Noted that Leon's other GitHub accounts, such as connectivehub, get collaborator access as a backup. Bumped to v0.3 DRAFT. | v0.3 DRAFT |
+| 4 Dec 2026 | Julie (Leon's information and storage agent) | Rewrote every file so each one explains what it is, why it exists, what goes here, how to change it, and who looks after it, before any other content. Inventory now has empty starter tables. Bumped to v0.2 DRAFT. | v0.2 DRAFT |
+| 4 Dec 2026 | Julie (Leon's information and storage agent) | Created the Leon OS folder shell in thehongxuanlee@gmail.com Drive: Core, Quickstart, Change Log, area READMEs, role template, meta pages, inventory, skills and secrets placeholders. All marked v0.1 DRAFT. No role pages filled in. Secrets deferred. Notion not touched. | v0.1 DRAFT |

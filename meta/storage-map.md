@@ -1,0 +1,38 @@
+# Storage map
+
+This file is the map of where Leon's information lives, and the rules for where an AI may write.
+
+## Why it exists
+
+Leon keeps files in a GitHub repository, in more than one Google account, and also in Notion. Without a map, agents create pages and folders in the wrong place, or invent a new location.
+
+## What goes here
+
+The official copy of Leon OS, where the Drive and Notion copies live, where Connective Labs company files live, and the write rules. It also points to skills and to the secrets placeholder.
+
+- The official copy (master) of Leon OS is the GitHub repository [sketchcore/leon-os](https://github.com/sketchcore/leon-os). sketchcore is Leon's personal GitHub account. Leon's other GitHub accounts, such as connectivehub, have collaborator access as a backup, in case the sketchcore account is ever blocked.
+- The Google Drive folder in thehongxuanlee@gmail.com is a read-only mirror, updated after GitHub. If the two differ, GitHub wins.
+- Notion is a readable copy for Leon and for Notion AI, and the place for live databases such as an org chart or logs. Notion must never hold information that conflicts with these files. The Notion page now called CEO's Office is Notion AI's own instructions. It is not the top layer. It will later be told to follow Leon OS first.
+- The Workspace Index is a Notion page that maps Leon's Notion workspace: https://app.notion.com/p/3fc0bad7c75e815d9806ed949a93efa3
+- Connective Labs HQ, the company's business files, lives in the Google Drive of connectivehub.hq@gmail.com. It is not inside Leon OS, and not in Leon's personal Drive.
+
+## How to add or change something
+
+Do not move, rename, or add a new top-level location without Leon's approval, or without asking Julie (Leon's information and storage agent) if the question is about storage. If the map changes, update this file, check that [01 Leon OS - Core.md](../01%20Leon%20OS%20-%20Core.md) still matches, and add a line to [03 Change Log.md](../03%20Change%20Log.md). Make the change in the GitHub repository first, then update the Google Drive mirror to match.
+
+## Who looks after it
+
+Julie (Leon's information and storage agent) looks after this map.
+
+## Write rules
+
+- File work by project or area, not by which agent did it.
+- Every shared page or file must name its owner, what others may add, and in what format. For example, the Daily Time Log has been edited by Grok Bot, Muse and Doubao. It must state who owns it and what others may add.
+- Do not create anything new at the top level of the GitHub repository, of Notion, or of Drive without Julie's or Leon's approval.
+- Do not restructure, move or delete existing material without Leon's approval.
+- If you cannot find where to write, stop and ask. Never invent a location.
+
+## Skills and secrets
+
+- Skills live in the [skills/](../skills/) folder in Leon OS, as a folder with a `SKILL.md` file.
+- Secrets are not stored here yet. See [secrets/README.md](../secrets/README.md). Do not store raw secrets in Notion or in this folder.
