@@ -8,7 +8,7 @@ Leon keeps files in a GitHub repository, in more than one Google account, and al
 
 ## What goes here
 
-The official copy of Leon OS, where the Drive and Notion copies live, where Connective Labs company files live, and the write rules. It also points to [platforms/](../platforms/) (per-tool pages), [inbox/](../inbox/) (notes for weekly review), skills, and the secrets placeholder.
+The official copy of Leon OS, where the Drive and Notion copies live, where Connective Labs company files live, and the write rules. It also points to [roles/identity-register.md](../roles/identity-register.md) (accounts, roles vs platforms, signing rule), [platforms/](../platforms/) (per-tool pages), [inbox/](../inbox/) (notes for weekly review), skills, and the secrets placeholder.
 
 - The official copy (master) of Leon OS is the GitHub repository [sketchcore/leon-os](https://github.com/sketchcore/leon-os). sketchcore is Leon's personal GitHub account. Leon's other GitHub accounts, such as connectivehub, have collaborator access as a backup, in case the sketchcore account is ever blocked.
 - The Google Drive folder in thehongxuanlee@gmail.com is a read-only mirror, updated after GitHub. If the two differ, GitHub wins.
@@ -31,6 +31,7 @@ Julie (Leon's information and storage agent) looks after this map.
 - Do not create anything new at the top level of the GitHub repository, of Notion, or of Drive without Julie's or Leon's approval.
 - Do not restructure, move or delete existing material without Leon's approval.
 - If you cannot find where to write, stop and ask. Never invent a location.
+- Sign shared AI writes as Role (Platform). Full rule and account list: [roles/identity-register.md](../roles/identity-register.md).
 
 ## Platforms and inbox
 

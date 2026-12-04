@@ -1,6 +1,6 @@
 # Leon OS: Core
 
-**Version:** v0.4 DRAFT  
+**Version:** v0.5 DRAFT  
 **Date:** 4 December 2026  
 **Owner:** Leon Lee
 
@@ -14,7 +14,7 @@ Leon uses many AI tools, and those tools will change. These rules need to last b
 
 ## What goes here
 
-This file holds the main rules: how decisions are ranked, the list of areas and roles, where things live, and the rules for writing and storing work. More detail lives in the other files in this folder. Role instructions will live in [roles/](roles/). Tool-specific rules that do not contradict this file live under [platforms/](platforms/). Short notes awaiting review live in [inbox/](inbox/). The map of where things are stored is in [meta/storage-map.md](meta/storage-map.md).
+This file holds the main rules: how decisions are ranked, the list of areas and roles, where things live, and the rules for writing and storing work. More detail lives in the other files in this folder. Role instructions will live in [roles/](roles/). [roles/identity-register.md](roles/identity-register.md) lists Leon's accounts, roles versus platforms, and how to sign shared writes as Role (Platform). Tool-specific rules that do not contradict this file live under [platforms/](platforms/). Short notes awaiting review live in [inbox/](inbox/). The map of where things are stored is in [meta/storage-map.md](meta/storage-map.md).
 
 ## How to add or change something
 
@@ -78,7 +78,7 @@ Role instruction pages will live in [roles/](roles/). Until they are written, us
 ## Write rules
 
 - File work in the project or area home, not in a folder or page named after the agent.
-- Every shared page or file must name its owner, what others may add, and in what format.
+- Every shared page or file must name its owner, what others may add, and in what format. When an AI writes to a shared place, sign as Role (Platform); see [roles/identity-register.md](roles/identity-register.md).
 - Do not create anything new at the top level of the GitHub repository, of Notion, or of Drive without Julie's or Leon's approval.
 - Do not restructure, move or delete existing material without Leon's approval.
 - Do not send messages or emails on Leon's behalf without his approval.
@@ -87,4 +87,4 @@ Role instruction pages will live in [roles/](roles/). Until they are written, us
 
 ## Version
 
-This file is v0.4 DRAFT, pending Leon's review. The short pasteable summary is [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md). That file must quote this version number. Changes to Core, Quickstart, roles, tools or rules are logged in [03 Change Log.md](03%20Change%20Log.md).
+This file is v0.5 DRAFT, pending Leon's review. The short pasteable summary is [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md). That file must quote this version number. Changes to Core, Quickstart, roles, tools or rules are logged in [03 Change Log.md](03%20Change%20Log.md).

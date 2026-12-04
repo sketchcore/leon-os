@@ -8,7 +8,7 @@ If a role's instructions only live inside one tool, they get lost when the tool 
 
 ## What goes here
 
-One file per role, written from [_role-template.md](_role-template.md). Until those files are written, use the role list in [01 Leon OS - Core.md](../01%20Leon%20OS%20-%20Core.md). Nothing else belongs here.
+One file per role, written from [_role-template.md](_role-template.md). Until those files are written, use the role list in [01 Leon OS - Core.md](../01%20Leon%20OS%20-%20Core.md). [identity-register.md](identity-register.md) lists Leon's accounts, explains roles versus platforms, and sets the signing rule for shared writes. Nothing else belongs here.
 
 Roles to be written (no individual files yet):
 

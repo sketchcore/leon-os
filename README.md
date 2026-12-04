@@ -2,7 +2,7 @@
 
 This folder is Leon Lee's personal operating system: a set of plain text files that tell every AI working for him who he is, how his work is organised, where to put things, and what needs his approval.
 
-**Version:** v0.4 DRAFT  
+**Version:** v0.5 DRAFT  
 **Date:** 4 December 2026  
 **Owner:** Leon Lee  
 **Official copy (master):** the GitHub repository [sketchcore/leon-os](https://github.com/sketchcore/leon-os). sketchcore is Leon's personal GitHub account.  
@@ -18,7 +18,7 @@ Leon uses many AI tools, including Grok Bot, Muse, Doubao and Claude, and those 
 - [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md) is a short summary you can paste into a tool that cannot open this repository.
 - [03 Change Log.md](03%20Change%20Log.md) is the history of changes to Leon OS itself.
 - [areas/](areas/) has a home for Connective Labs (Leon's company), for projects, and for personal life.
-- [roles/](roles/) will hold one instruction file per role. Only the template is here so far.
+- [roles/](roles/) holds one instruction file per role (template only so far) and [roles/identity-register.md](roles/identity-register.md) for Leon's accounts, roles versus platforms, and signing shared writes.
 - [meta/](meta/) has the storage map and the guide for writing instructions.
 - [inventory/](inventory/) is the list of tools, subscriptions, cloud services, code repositories, devices and API keys.
 - [skills/](skills/) is for reusable how-to guides that any tool can load.
@@ -39,7 +39,7 @@ Julie (Leon's information and storage agent) looks after this folder and how it 
 
 1. Start with [01 Leon OS - Core.md](01%20Leon%20OS%20-%20Core.md). That file is the authority.
 2. If you cannot open this repository, use [02 Leon OS - Quickstart.md](02%20Leon%20OS%20-%20Quickstart.md). Paste it into the tool's instructions. Quickstart is a short summary. Core still wins.
-3. Then open the file for your role in [roles/](roles/) when it exists. Until then, use the role list in Core and the template in [roles/_role-template.md](roles/_role-template.md).
+3. Then open the file for your role in [roles/](roles/) when it exists. Until then, use the role list in Core and the template in [roles/_role-template.md](roles/_role-template.md). Read [roles/identity-register.md](roles/identity-register.md) for accounts and how to sign shared writes.
 4. For where things live, read [meta/storage-map.md](meta/storage-map.md).
 5. For how to write or update a role's instructions, read [meta/how-to-write-instructions.md](meta/how-to-write-instructions.md).
 
@@ -49,4 +49,4 @@ Clone or download the GitHub repository, or copy the Drive mirror after it has b
 
 ## Version
 
-This is v0.4 DRAFT, pending Leon's review. Platform pages and the inbox are new in v0.4. Role instruction pages are not filled in yet. The inventory has empty tables waiting to be filled. Secrets are not stored here yet. Notion has not been updated to match this folder.
+This is v0.5 DRAFT, pending Leon's review. The identity register is new in v0.5. Role instruction pages are not filled in yet. The inventory has empty tables waiting to be filled. Secrets are not stored here yet. Notion has not been updated to match this folder.
