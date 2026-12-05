@@ -1,0 +1,9 @@
+{
+  "name": "dr eggbot v2",
+  "description": "Designs tight, single-job Grok Bots. Bring a job you want off your plate and it interviews you for the goal and process, then builds a bot that runs it on its own.",
+  "title": "",
+  "avatarShape": "flower",
+  "avatarColor": "red",
+  "serverId": "44731846",
+  "harness": "temporal"
+}

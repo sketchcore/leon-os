@@ -2,8 +2,8 @@
 
 This folder is Leon Lee's personal operating system: a set of plain text files that tell every AI working for him who he is, how his work is organised, where to put things, and what needs his approval.
 
-**Version:** v0.6  
-**Date:** 4 December 2026  
+**Version:** v0.7  
+**Date:** 5 December 2026  
 **Owner:** Leon Lee  
 **Official copy (master):** the GitHub repository [sketchcore/leon-os](https://github.com/sketchcore/leon-os). sketchcore is Leon's personal GitHub account.  
 **Drive copy:** a read-only mirror in thehongxuanlee@gmail.com Google Drive, updated after GitHub. If the two differ, GitHub wins.
@@ -25,8 +25,16 @@ Leon uses many AI tools, including Grok Bot, Muse, Doubao and Claude, and those 
 - [inventory/](inventory/) is a pointer to the tech stack register in Notion. It does not hold the rows.
 - [platforms/](platforms/) has one page per AI tool for rules that apply only on that platform. Kenji (Leon's CTO agent) owns this folder. Core still wins if anything conflicts.
 - [inbox/](inbox/) is where Leon or any AI leaves short notes about lessons that must become lasting rules. Julie (Leon's information and storage agent) reviews it each week.
+- [bots/](bots/) holds current Grok Bot role files (`bots/<name>.md`). Parked bots are in [bots/parked/](bots/parked/).
+- [backup/](backup/) holds dated snapshots of earlier Grok Bot profile text, named by bot.
+- [docs/](docs/) holds the 5 December 2026 fleet notes: [org.md](docs/org.md), [role-format.md](docs/role-format.md) and [changes.md](docs/changes.md).
 - [secrets/](secrets/) is a pointer to the password manager. No passwords or keys are stored here.
 - [00 README.md](00%20README.md) is a short pointer to this file, so the folder sorts clearly in Google Drive.
+
+
+## Grok Bot descriptions and skills
+
+Grok Bot descriptions and skills are the live copy. This repository is the backup, refreshed weekly.
 
 ## How to add or change something
 
@@ -52,4 +60,4 @@ Clone or download the GitHub repository, or copy the Drive mirror after it has b
 
 ## Version
 
-This is v0.6. Role instruction pages are not filled in yet. The inventory is a pointer to Kenji's Notion tech stack register. Secrets are not stored here. Notion has not yet been updated to match this folder, except that Kenji is moving the Firecrawl and Kylon Radars rows into the register.
+This is v0.7. Grok Bot role files are backed up in bots/, with a pre-change snapshot in backup/2026-12-05-before/. Role pages under roles/<name>/ are not filled in yet. The inventory is a pointer to Kenji's Notion tech stack register. Secrets are not stored here. Notion has not yet been updated to match this folder, except that Kenji is moving the Firecrawl and Kylon Radars rows into the register.

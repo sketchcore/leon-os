@@ -12,7 +12,11 @@ Each shared skill is its own folder under `skills/`, containing a `SKILL.md` fil
 
 If only one role uses the skill, put it in `roles/<name>/skills/<skill-name>/SKILL.md` instead. If a second role starts to use that skill, move it here and update the links on both role pages.
 
-There are no skill folders here yet.
+These shared Grok Bot skills are backed up here. Grok Bot is the live copy; this folder is the backup, refreshed weekly:
+
+- [engineering-routing](engineering-routing/SKILL.md)
+- [offload-to-other-agents](offload-to-other-agents/SKILL.md)
+- [daily-time-log-format](daily-time-log-format/SKILL.md)
 
 Example of the format (this is an illustration, not a real skill):
 
